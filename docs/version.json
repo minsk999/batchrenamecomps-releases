@@ -1,13 +1,13 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "date": "2026-11-28",
   "notes": [
-    "페이지가 「캠페인_숫자」 사이에 끼던 문제 수정",
-    "이름변경·적용이 성공·실패를 알려줍니다",
-    "폴더 버튼이 프로젝트 폴더를 재편하기 전에 물어봅니다"
+    "설정이 사라져도 되살아납니다",
+    "바꿀 이름을 누르기 전에 보여줍니다",
+    "배너 규격(728x90 등)을 해상도로 인식합니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.6.zip",
-  "sha256": "ebe627429ba879b2b9ef41a64b8903d5221ac11530e79dd9a6fbb5358d100492",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.7.zip",
+  "sha256": "d9537aee98e22eae14c5901b570ed308ac3a238553649b162228b45748f0afe0",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }

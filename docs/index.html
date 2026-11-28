@@ -241,7 +241,7 @@
       </span>
       BatchRenameComps
     </div>
-    <span class="ver">v1.0.6</span>
+    <span class="ver">v1.0.7</span>
     <span class="spacer"></span>
     <button class="theme-btn" id="theme" aria-label="테마 전환">
       <svg id="theme-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -289,10 +289,10 @@
 
         <div class="card dlcard">
           <div class="dlinfo">
-            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.6</span></div>
+            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.7</span></div>
             <div class="dlmeta">Windows · macOS 설치 패키지 (ZIP) · 스크립트 .jsx 포함<br>애프터이펙트 2021(18.4) / 프리미어 프로 2021(15.4) 이상 필요</div>
           </div>
-          <a class="dlbtn" href="BatchRenameComps_v1.0.6.zip" download>
+          <a class="dlbtn" href="BatchRenameComps_v1.0.7.zip" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 11l5 5 5-5M5 21h14"/></svg>
             <span>다운로드 <span class="sz">ZIP</span></span>
           </a>
@@ -643,7 +643,13 @@
         <div class="card">
           <div class="changelog">
             <details class="cl-entry current" open>
-              <summary class="cl-head"><span class="cl-ver">v1.0.6</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <summary class="cl-head"><span class="cl-ver">v1.0.7</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <div class="cl-body"><div class="cl-body-inner"><ul><li><b>설정이 사라져도 되살아납니다</b> - 폴더트리·해상도 프리셋·작업자 이니셜 같은 설정이 윈도우 임시 폴더에만 있었어요. 디스크 정리나 AE 판올림 한 번에 통째로 날아갔고, 실제로 그런 일이 있었습니다. 이제 따로 파일로도 저장해 두고, 없어지면 패널을 켤 때 알아서 되살립니다.</li>
+                <li><b>바꿀 이름을 누르기 전에 보여줍니다</b> - 입력칸 아래에 <b>완성될 이름이 실시간으로</b> 나옵니다. 해상도·작업자가 들어가는 자리는 규칙이 조금 까다로운데, 이제 누르기 전에 확인할 수 있어요.</li>
+                <li><b>배너 규격을 해상도로 알아봅니다</b> - <code>728x90</code>·<code>970x90</code>·<code>320x50</code> 처럼 세로가 두 자리인 규격을 해상도로 못 알아봤어요. 그래서 그런 이름을 불러오면 해상도가 <b>작업내용 칸</b>으로 잘못 들어갔습니다. 고쳤어요.</li></ul></div></div>
+            </details>
+            <details class="cl-entry">
+              <summary class="cl-head"><span class="cl-ver">v1.0.6</span><span class="cl-date">2026-11-28</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
               <div class="cl-body"><div class="cl-body-inner"><ul><li><b>페이지가 엉뚱한 자리에 끼던 문제 수정</b> - 캠페인 이름이 <code>그램_1</code> 처럼 숫자로 끝나면 페이지가 그 사이에 끼어 <code>그램_3p_1</code> 이 됐어요. 이제 <code>그램_1_3p</code> 로 제자리에 붙습니다.</li>
                 <li><b>눌러도 아무 말이 없던 버튼들이 대답합니다</b> - <b>이름변경</b>·<b>선택변경</b>·각 칸의 <b>↻</b> 는 실패해도 화면에 아무 표시가 없었어요. 선택한 컴프가 없는 건지 바꾸다 실패한 건지 알 수 없었습니다. 이제 이름을 바꾸면 패널 위에 <b>몇 개를 바꿨는지</b> 뜨고, 안 됐으면 이유를 알려줍니다.</li>
                 <li><b>폴더 버튼이 먼저 물어봅니다</b> - 폴더 버튼은 프로젝트 패널의 <b>기존 폴더 구조를 재편하고 빈 폴더를 삭제</b>합니다. 그런데 툴팁은 「빈 로컬 폴더트리 생성」이라고만 적혀 있었고 확인창도 없었어요. 이제 폴더가 있는 프로젝트에서는 몇 개가 재편되는지 알려주고 묻습니다. 되돌리기(Ctrl+Z) 한 번으로 통째로 복구됩니다.</li>
@@ -698,7 +704,7 @@
         </div>
       </section>
 
-      <footer>BatchRenameComps v1.0.6 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
+      <footer>BatchRenameComps v1.0.7 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
     </main>
   </div>
 </div>
