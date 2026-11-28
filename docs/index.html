@@ -241,7 +241,7 @@
       </span>
       BatchRenameComps
     </div>
-    <span class="ver">v1.0.7</span>
+    <span class="ver">v1.0.8</span>
     <span class="spacer"></span>
     <button class="theme-btn" id="theme" aria-label="테마 전환">
       <svg id="theme-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -289,10 +289,10 @@
 
         <div class="card dlcard">
           <div class="dlinfo">
-            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.7</span></div>
+            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.8</span></div>
             <div class="dlmeta">Windows · macOS 설치 패키지 (ZIP) · 스크립트 .jsx 포함<br>애프터이펙트 2021(18.4) / 프리미어 프로 2021(15.4) 이상 필요</div>
           </div>
-          <a class="dlbtn" href="BatchRenameComps_v1.0.7.zip" download>
+          <a class="dlbtn" href="BatchRenameComps_v1.0.8.zip" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 11l5 5 5-5M5 21h14"/></svg>
             <span>다운로드 <span class="sz">ZIP</span></span>
           </a>
@@ -643,7 +643,15 @@
         <div class="card">
           <div class="changelog">
             <details class="cl-entry current" open>
-              <summary class="cl-head"><span class="cl-ver">v1.0.7</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <summary class="cl-head"><span class="cl-ver">v1.0.8</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <div class="cl-body"><div class="cl-body-inner"><ul><li><b>★한글이 제대로 입력됩니다</b> - 치는 중인 글자가 <b>입력칸 안에 바로</b> 보입니다. 화면 왼쪽 위에 뜨던 작은 회색 상자도 더 이상 안 뜹니다. 패널이 윈도우 입력기와 어긋나 있던 것이 원인이었고, 애프터이펙트·프리미어 양쪽에서 고쳤습니다.</li>
+                <li><b>글자 커서가 미끄러져 따라옵니다</b> - 타자를 칠 때 커서가 다음 자리로 건너뛰지 않고 부드럽게 따라갑니다. 사내 다른 도구들과 같은 움직임입니다.</li>
+                <li><b>프리미어 - 고른 시퀀스의 이름이 바뀝니다</b> - 프로젝트 패널에서 <b>선택한 시퀀스</b>가 아니라 타임라인에 열려 있는 시퀀스의 이름이 바뀌던 문제를 고쳤습니다. 아무것도 고르지 않았을 때만 열려 있는 시퀀스를 씁니다.</li>
+                <li><b>프리미어 - 파일 임포트가 됩니다</b> - 임포트 버튼이 프리미어에서도 동작합니다. 고른 폴더가 <b>02_Sc</b> 빈 안에 폴더 구조 그대로 들어옵니다. 한글 파일명도 정상입니다. (종류별 자동 분류는 아직 애프터이펙트에서만 됩니다)</li>
+                <li><b>안내 문구가 쓰는 프로그램에 맞게 나옵니다</b> - 업데이트를 마쳤을 때 프리미어에서도 "애프터이펙트를 끄면 적용됩니다"라고 나오던 것을 고쳤습니다. 렌더 버튼을 눌렀을 때도 프리미어에서 왜 안 되는지와 <b>Ctrl+M</b> 으로 내보내면 된다는 것을 알려줍니다.</li></ul></div></div>
+            </details>
+            <details class="cl-entry">
+              <summary class="cl-head"><span class="cl-ver">v1.0.7</span><span class="cl-date">2026-11-28</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
               <div class="cl-body"><div class="cl-body-inner"><ul><li><b>★프리미어에서 이름변경을 되돌리면 이름이 망가지던 문제</b> - 프리미어에서 시퀀스 이름을 바꾼 뒤 <b>Ctrl+Z</b> 를 누르면 <code>__brc_tmp_1_1795…</code> 같은 임시 이름으로 바뀌고 원래 이름이 사라졌어요. 프리미어를 쓰신다면 꼭 받아 주세요.</li><li><b>설정이 사라져도 되살아납니다</b> - 폴더트리·해상도 프리셋·작업자 이니셜 같은 설정이 윈도우 임시 폴더에만 있었어요. 디스크 정리나 AE 판올림 한 번에 통째로 날아갔고, 실제로 그런 일이 있었습니다. 이제 따로 파일로도 저장해 두고, 없어지면 패널을 켤 때 알아서 되살립니다.</li>
                 <li><b>바꿀 이름을 누르기 전에 보여줍니다</b> - 입력칸 아래에 <b>완성될 이름이 실시간으로</b> 나옵니다. 해상도·작업자가 들어가는 자리는 규칙이 조금 까다로운데, 이제 누르기 전에 확인할 수 있어요.</li>
                 <li><b>배너 규격을 해상도로 알아봅니다</b> - <code>728x90</code>·<code>970x90</code>·<code>320x50</code> 처럼 세로가 두 자리인 규격을 해상도로 못 알아봤어요. 그래서 그런 이름을 불러오면 해상도가 <b>작업내용 칸</b>으로 잘못 들어갔습니다. 고쳤어요.</li></ul></div></div>
@@ -704,7 +712,7 @@
         </div>
       </section>
 
-      <footer>BatchRenameComps v1.0.7 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
+      <footer>BatchRenameComps v1.0.8 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
     </main>
   </div>
 </div>
