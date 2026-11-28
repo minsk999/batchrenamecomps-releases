@@ -1,14 +1,13 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "date": "2026-11-28",
   "notes": [
-    "자동 분류가 같은 이름의 파일을 지우지 않습니다",
-    "자동 분류가 지금 열린 프로젝트의 폴더로 옮깁니다",
-    "작업자 이니셜을 영상팀 명단으로만 알아봅니다",
-    "이름을 고칠 때 광고주·캠페인·작업내용이 지워지거나 늘어나지 않습니다"
+    "알림을 연달아 띄워도 두 번째 알림이 일찍 사라지지 않습니다",
+    "입력칸에 맞춤법 빨간 밑줄이 뜨지 않습니다",
+    "작업자 칸에 같은 값을 다시 넣어도 두 번 들어가지 않습니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.9.zip",
-  "sha256": "d83cca25bad660fbf78886434c7d9e38c1d1c9eae6fb2f38c829189e19a30dd0",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.10.zip",
+  "sha256": "bf5808f2e084779c644834985ae858beef11db6a6fcb7475d465ed8f083a6ce0",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
