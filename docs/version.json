@@ -1,13 +1,13 @@
 {
-  "version": "1.0.5",
-  "date": "2026-09-03",
+  "version": "1.0.6",
+  "date": "2026-11-28",
   "notes": [
-    "불러오기가 내 작업자 이니셜을 덮어쓰지 않습니다",
-    "렌더 방식(바로 렌더 / 큐에만 추가)을 처음 한 번 묻습니다",
-    "설정 내보내기에 작업자·자동 출력·툴팁이 포함됩니다"
+    "페이지가 「캠페인_숫자」 사이에 끼던 문제 수정",
+    "이름변경·적용이 성공·실패를 알려줍니다",
+    "폴더 버튼이 프로젝트 폴더를 재편하기 전에 물어봅니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.5.zip",
-  "sha256": "240782d0cb63f67223bf7be88f9bc527e10d46fffaf00808d9a49f3f65827e34",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.6.zip",
+  "sha256": "ebe627429ba879b2b9ef41a64b8903d5221ac11530e79dd9a6fbb5358d100492",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
