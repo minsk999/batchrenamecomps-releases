@@ -2,12 +2,13 @@
   "version": "1.0.7",
   "date": "2026-11-28",
   "notes": [
+    "프리미어에서 이름변경 후 되돌리기가 제대로 됩니다",
     "설정이 사라져도 되살아납니다",
     "바꿀 이름을 누르기 전에 보여줍니다",
     "배너 규격(728x90 등)을 해상도로 인식합니다"
   ],
   "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.7.zip",
-  "sha256": "d9537aee98e22eae14c5901b570ed308ac3a238553649b162228b45748f0afe0",
+  "sha256": "0f1ebf627afa06ab094418528215daa6fa7a8f42228896d343093a4cc9b57ccc",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
