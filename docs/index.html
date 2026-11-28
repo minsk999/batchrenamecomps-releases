@@ -241,7 +241,7 @@
       </span>
       BatchRenameComps
     </div>
-    <span class="ver">v1.0.8</span>
+    <span class="ver">v1.0.9</span>
     <span class="spacer"></span>
     <button class="theme-btn" id="theme" aria-label="테마 전환">
       <svg id="theme-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -289,10 +289,10 @@
 
         <div class="card dlcard">
           <div class="dlinfo">
-            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.8</span></div>
+            <div class="dltitle">BatchRenameComps <span class="ver">v1.0.9</span></div>
             <div class="dlmeta">Windows · macOS 설치 패키지 (ZIP) · 스크립트 .jsx 포함<br>애프터이펙트 2021(18.4) / 프리미어 프로 2021(15.4) 이상 필요</div>
           </div>
-          <a class="dlbtn" href="BatchRenameComps_v1.0.8.zip" download>
+          <a class="dlbtn" href="BatchRenameComps_v1.0.9.zip" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 11l5 5 5-5M5 21h14"/></svg>
             <span>다운로드 <span class="sz">ZIP</span></span>
           </a>
@@ -643,7 +643,15 @@
         <div class="card">
           <div class="changelog">
             <details class="cl-entry current" open>
-              <summary class="cl-head"><span class="cl-ver">v1.0.8</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <summary class="cl-head"><span class="cl-ver">v1.0.9</span><span class="cl-date">2026-11-28</span><span class="cl-badge">최신</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <div class="cl-body"><div class="cl-body-inner"><ul><li><b>★자동 분류가 파일을 지우지 않습니다</b> - 옮길 폴더에 <b>같은 이름의 파일</b>이 이미 있으면, 예전에는 그 파일을 지우고 덮어썼습니다. 카메라 카드 두 장의 <b>C0001</b> 처럼 이름이 겹치면 앞의 파일이 사라졌습니다. 이제는 지우지 않고 <b>C0001_2</b> 처럼 번호를 붙여 옮기고, 몇 개를 그렇게 했는지 알려줍니다. 이미 같은 내용의 파일이 옮겨져 있으면 사본을 또 만들지 않습니다.</li>
+                <li><b>자동 분류가 지금 열린 프로젝트의 폴더로 옮깁니다</b> - 예전에는 <b>마지막으로 만든 폴더트리</b>로 옮겨서, 다른 프로젝트를 열고 분류해도 며칠 전 프로젝트 폴더로 파일이 갈 수 있었습니다. 이제는 지금 열린 프로젝트의 폴더트리로 옮깁니다. 프로젝트가 폴더트리 밖에 있으면 파일은 그 자리에 두고 임포트만 합니다.</li>
+                <li><b>작업자 이니셜을 영상팀 명단으로만 알아봅니다</b> - 영상팀 명단에 있는 이니셜만 작업자로 봅니다. <b>TVC</b> 같은 매체 약어나 대문자 광고주를 작업자로 잘못 알고 지우던 문제를 고쳤습니다. 작업자를 넣으면 늘 <b>작업자_@작업종류_작업구분</b> 순서가 됩니다.</li>
+                <li><b>이름을 고칠 때 다른 칸이 지워지거나 늘어나지 않습니다</b> - 작업내용·캠페인을 넣을 때 작업자가 지워지던 것, 빈 칸이 맨 뒤에 붙던 것, 작업내용을 다시 적용할 때마다 이름이 길어지던 것을 고쳤습니다. 광고주·캠페인에 넣은 <b>_</b> 는 <b>-</b> 로 바뀝니다(다시 불러올 때 칸이 갈라지지 않게).</li>
+                <li><b>불러오기 → 이름변경에서 값이 그대로 남습니다</b> - 목록에 없는 해상도(<b>300x250</b> 등)나 <b>retuch3</b> 같은 작업구분이 불러온 뒤 이름을 바꾸면 사라지거나 retuch1 로 돌아가던 것을 고쳤습니다.</li></ul></div></div>
+            </details>
+            <details class="cl-entry">
+              <summary class="cl-head"><span class="cl-ver">v1.0.8</span><span class="cl-date">2026-11-28</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
               <div class="cl-body"><div class="cl-body-inner"><ul><li><b>★한글이 제대로 입력됩니다</b> - 치는 중인 글자가 <b>입력칸 안에 바로</b> 보입니다. 화면 왼쪽 위에 뜨던 작은 회색 상자도 더 이상 안 뜹니다. 패널이 윈도우 입력기와 어긋나 있던 것이 원인이었고, 애프터이펙트·프리미어 양쪽에서 고쳤습니다.</li>
                 <li><b>글자 커서가 미끄러져 따라옵니다</b> - 타자를 칠 때 커서가 다음 자리로 건너뛰지 않고 부드럽게 따라갑니다. 사내 다른 도구들과 같은 움직임입니다.</li>
                 <li><b>프리미어 - 고른 시퀀스의 이름이 바뀝니다</b> - 프로젝트 패널에서 <b>선택한 시퀀스</b>가 아니라 타임라인에 열려 있는 시퀀스의 이름이 바뀌던 문제를 고쳤습니다. 아무것도 고르지 않았을 때만 열려 있는 시퀀스를 씁니다.</li>
@@ -712,7 +720,7 @@
         </div>
       </section>
 
-      <footer>BatchRenameComps v1.0.8 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
+      <footer>BatchRenameComps v1.0.9 · 영상팀 내부용 · 문의: 팀장(구민석)</footer>
     </main>
   </div>
 </div>

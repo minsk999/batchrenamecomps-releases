@@ -1,14 +1,14 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "date": "2026-11-28",
   "notes": [
-    "한글이 치는 중에도 입력칸에 바로 보입니다",
-    "글자 커서가 미끄러져 따라옵니다",
-    "프리미어: 프로젝트 패널에서 고른 시퀀스의 이름이 바뀝니다",
-    "프리미어: 파일 임포트 버튼이 됩니다"
+    "자동 분류가 같은 이름의 파일을 지우지 않습니다",
+    "자동 분류가 지금 열린 프로젝트의 폴더로 옮깁니다",
+    "작업자 이니셜을 영상팀 명단으로만 알아봅니다",
+    "이름을 고칠 때 광고주·캠페인·작업내용이 지워지거나 늘어나지 않습니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.8.zip",
-  "sha256": "05379b48b473e5a15b78aba113ae2fc35f8e3b140aee0e5cdf1b5523975d64b8",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.9.zip",
+  "sha256": "d83cca25bad660fbf78886434c7d9e38c1d1c9eae6fb2f38c829189e19a30dd0",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
