@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "date": "2026-11-30",
   "notes": [
-    "작업자 명단을 나스갤러리에서 받아 옵니다 — 사람이 바뀌면 패널을 다시 열기만 하면 됩니다",
-    "패널을 넓히면 입력칸과 버튼이 끝까지 늘어납니다"
+    "결과 이름 옆에 복사 버튼이 생겼습니다",
+    "결과 이름 칸의 글자 크기·높이·간격을 위 입력칸과 맞췄습니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.11.zip",
-  "sha256": "50021cd49acfc8f74ace3e70216a8df58612b365439a7812867f818300967a2b",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.12.zip",
+  "sha256": "08e7480609a74c40911e149f33e1e4ed3428412d677ddf45376771486f6aa28a",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
