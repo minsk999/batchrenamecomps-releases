@@ -1,12 +1,13 @@
 {
-  "version": "1.0.12",
-  "date": "2026-11-30",
+  "version": "1.0.13",
+  "date": "2026-12-10",
   "notes": [
-    "결과 이름 옆에 복사 버튼이 생겼습니다",
-    "결과 이름 칸의 글자 크기·높이·간격을 위 입력칸과 맞췄습니다"
+    "결과 이름 글자를 눌러도 바로 복사됩니다",
+    "한글 다음에 ? ! 띄어쓰기를 치면 커서가 왼쪽에 서던 것을 고쳤습니다",
+    "날짜 칸을 비우고 날짜 버튼을 누르면 오늘 날짜가 채워집니다"
   ],
-  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.12.zip",
-  "sha256": "08e7480609a74c40911e149f33e1e4ed3428412d677ddf45376771486f6aa28a",
+  "zip": "https://raw.githubusercontent.com/minsk999/batchrenamecomps-releases/main/docs/BatchRenameComps_v1.0.13.zip",
+  "sha256": "93128803e484ed28b427265ab1a1bdcb134896a6da636b086e9817c258102454",
   "site": "https://minsk999.github.io/batchrenamecomps-releases/",
   "minHost": "AEFT 18.4 / PPRO 15.4"
 }
